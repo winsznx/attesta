@@ -98,7 +98,7 @@ export function AppFooter() {
             </a>
           </div>
           <div className="text-center text-sm text-muted-foreground">
-            <p>&copy; 2025 Attesta. All rights reserved.</p>
+            <p>&copy; 2026 Attesta. All rights reserved.</p>
             <p className="mt-2">
               <Link href="/terms" className="hover:text-foreground underline">Terms</Link>
               {" · "}
