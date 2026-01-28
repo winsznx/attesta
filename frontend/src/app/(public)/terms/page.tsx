@@ -11,7 +11,7 @@ export default function TermsOfServicePage() {
             Terms of Service
           </h1>
           <p className="text-sm text-muted-foreground mb-8">
-            Last Updated: November 6, 2025
+            Last Updated: January 27, 2026
           </p>
 
           <div className="prose prose-slate dark:prose-invert max-w-none space-y-6">
